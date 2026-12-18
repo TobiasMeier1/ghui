@@ -210,3 +210,24 @@ Given a version **MAJOR.MINOR.PATCH**:
 | PATCH | Bug fixes (backward-compatible) | 1.0.0 → 1.0.1 |
 
 Pre-release: `2.0.0-alpha.1`, `2.0.0-beta.2`, `2.0.0-rc.1`
+
+
+---
+
+Thanks for making it to the bottom of the README! 🙌
+
+If ghui helped you or your team:
+
+- ⭐ Star this repo — it's the single biggest way to show support
+- 🐛 Report bugs — we read every issue
+- 💡 Share ideas — discussions are open to everyone
+- 🤝 Contribute — we welcome PRs from all skill levels
+- 💜 Sponsor — keep this project sustainable
+
+Crafted with ❤️ by the TobiasMeier1/ghui community.
+
+[![Last commit](https://img.shields.io/github/last-commit/TobiasMeier1/ghui)](https://github.com/TobiasMeier1/ghui/commits/main)
+[![Open issues](https://img.shields.io/github/issues/TobiasMeier1/ghui)](https://github.com/TobiasMeier1/ghui/issues)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+Made with coffee, curiosity, and way too many late nights. 🌙
